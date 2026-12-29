@@ -1,0 +1,20 @@
+{
+  "name": "unbroken-boxing-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Сайт-визитка студии единоборств UNBROKEN в Уфе",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1",
+    "verify": "node scripts/verify.mjs",
+    "axe": "node scripts/axe.mjs",
+    "shots": "node scripts/final-shots.mjs"
+  },
+  "devDependencies": {
+    "axe-core": "^4.11.0",
+    "playwright-core": "^1.66.1",
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,337 @@
+{
+  "url": "http://127.0.0.1:4173/",
+  "viewports": {
+    "desktop-wide": {
+      "title": "UNBROKEN — бокс, кикбоксинг и ОФП в Уфе | Персональный тренер",
+      "lang": "ru",
+      "viewport": "1440x900",
+      "scrollWidth": 1440,
+      "scrollHeight": 5623,
+      "horizontalOverflow": false,
+      "overflowing": [],
+      "h1Count": 1,
+      "h1Text": [
+        "Бокс и кикбоксинг — / один на один / с тренером"
+      ],
+      "h1Font": "Onest, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Golos Text\", \"Segoe UI\", Arial, sans-serif",
+      "h2Count": 7,
+      "brokenAnchors": [],
+      "internalLinkCount": 20,
+      "externalLinkCount": 8,
+      "externalWithoutSafeTarget": [],
+      "externalHosts": [
+        "www.avito.ru",
+        "yandex.ru"
+      ],
+      "unfilledHrefs": 0,
+      "images": [
+        {
+          "file": "hero-artur-480-DnKrIAJk.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в белой футболке «Федерация бокса Уфа» на улице"
+        },
+        {
+          "file": "coach-artur-480-CgMFGAVl.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в чёрной майке с медалями на шее"
+        },
+        {
+          "file": "studio-lobby-BQb9yVhd.webp",
+          "loaded": true,
+          "alt": "Лобби по адресу: Уфа, улица 50 лет СССР, 34"
+        }
+      ],
+      "imagesWithoutAlt": 0,
+      "menuButtonVisible": false,
+      "desktopNavVisible": true,
+      "touchControlsUnder44": [],
+      "fontsLoaded": [
+        "Onest",
+        "Golos Text"
+      ],
+      "pageErrors": []
+    },
+    "desktop": {
+      "title": "UNBROKEN — бокс, кикбоксинг и ОФП в Уфе | Персональный тренер",
+      "lang": "ru",
+      "viewport": "1280x800",
+      "scrollWidth": 1280,
+      "scrollHeight": 5536,
+      "horizontalOverflow": false,
+      "overflowing": [],
+      "h1Count": 1,
+      "h1Text": [
+        "Бокс и кикбоксинг — / один на один / с тренером"
+      ],
+      "h1Font": "Onest, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Golos Text\", \"Segoe UI\", Arial, sans-serif",
+      "h2Count": 7,
+      "brokenAnchors": [],
+      "internalLinkCount": 20,
+      "externalLinkCount": 8,
+      "externalWithoutSafeTarget": [],
+      "externalHosts": [
+        "www.avito.ru",
+        "yandex.ru"
+      ],
+      "unfilledHrefs": 0,
+      "images": [
+        {
+          "file": "hero-artur-480-DnKrIAJk.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в белой футболке «Федерация бокса Уфа» на улице"
+        },
+        {
+          "file": "coach-artur-480-CgMFGAVl.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в чёрной майке с медалями на шее"
+        },
+        {
+          "file": "studio-lobby-BQb9yVhd.webp",
+          "loaded": true,
+          "alt": "Лобби по адресу: Уфа, улица 50 лет СССР, 34"
+        }
+      ],
+      "imagesWithoutAlt": 0,
+      "menuButtonVisible": false,
+      "desktopNavVisible": true,
+      "touchControlsUnder44": [],
+      "fontsLoaded": [
+        "Onest",
+        "Golos Text"
+      ],
+      "pageErrors": []
+    },
+    "laptop": {
+      "title": "UNBROKEN — бокс, кикбоксинг и ОФП в Уфе | Персональный тренер",
+      "lang": "ru",
+      "viewport": "1024x768",
+      "scrollWidth": 1024,
+      "scrollHeight": 5464,
+      "horizontalOverflow": false,
+      "overflowing": [],
+      "h1Count": 1,
+      "h1Text": [
+        "Бокс и кикбоксинг — / один на один / с тренером"
+      ],
+      "h1Font": "Onest, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Golos Text\", \"Segoe UI\", Arial, sans-serif",
+      "h2Count": 7,
+      "brokenAnchors": [],
+      "internalLinkCount": 20,
+      "externalLinkCount": 8,
+      "externalWithoutSafeTarget": [],
+      "externalHosts": [
+        "www.avito.ru",
+        "yandex.ru"
+      ],
+      "unfilledHrefs": 0,
+      "images": [
+        {
+          "file": "hero-artur-480-DnKrIAJk.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в белой футболке «Федерация бокса Уфа» на улице"
+        },
+        {
+          "file": "coach-artur-480-CgMFGAVl.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в чёрной майке с медалями на шее"
+        },
+        {
+          "file": "studio-lobby-BQb9yVhd.webp",
+          "loaded": true,
+          "alt": "Лобби по адресу: Уфа, улица 50 лет СССР, 34"
+        }
+      ],
+      "imagesWithoutAlt": 0,
+      "menuButtonVisible": false,
+      "desktopNavVisible": true,
+      "touchControlsUnder44": [],
+      "fontsLoaded": [
+        "Onest",
+        "Golos Text"
+      ],
+      "pageErrors": []
+    },
+    "tablet": {
+      "title": "UNBROKEN — бокс, кикбоксинг и ОФП в Уфе | Персональный тренер",
+      "lang": "ru",
+      "viewport": "768x1024",
+      "scrollWidth": 768,
+      "scrollHeight": 7661,
+      "horizontalOverflow": false,
+      "overflowing": [],
+      "h1Count": 1,
+      "h1Text": [
+        "Бокс и кикбоксинг — / один на один / с тренером"
+      ],
+      "h1Font": "Onest, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Golos Text\", \"Segoe UI\", Arial, sans-serif",
+      "h2Count": 7,
+      "brokenAnchors": [],
+      "internalLinkCount": 20,
+      "externalLinkCount": 8,
+      "externalWithoutSafeTarget": [],
+      "externalHosts": [
+        "www.avito.ru",
+        "yandex.ru"
+      ],
+      "unfilledHrefs": 0,
+      "images": [
+        {
+          "file": "hero-artur-720-poi1VOc0.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в белой футболке «Федерация бокса Уфа» на улице"
+        },
+        {
+          "file": "coach-artur-639-Cjo6bIml.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в чёрной майке с медалями на шее"
+        },
+        {
+          "file": "studio-lobby-BQb9yVhd.webp",
+          "loaded": true,
+          "alt": "Лобби по адресу: Уфа, улица 50 лет СССР, 34"
+        }
+      ],
+      "imagesWithoutAlt": 0,
+      "menuButtonVisible": true,
+      "desktopNavVisible": false,
+      "touchControlsUnder44": [],
+      "fontsLoaded": [
+        "Onest",
+        "Golos Text"
+      ],
+      "pageErrors": []
+    },
+    "mobile": {
+      "title": "UNBROKEN — бокс, кикбоксинг и ОФП в Уфе | Персональный тренер",
+      "lang": "ru",
+      "viewport": "390x844",
+      "scrollWidth": 390,
+      "scrollHeight": 7875,
+      "horizontalOverflow": false,
+      "overflowing": [],
+      "h1Count": 1,
+      "h1Text": [
+        "Бокс и кикбоксинг — / один на один / с тренером"
+      ],
+      "h1Font": "Onest, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Golos Text\", \"Segoe UI\", Arial, sans-serif",
+      "h2Count": 7,
+      "brokenAnchors": [],
+      "internalLinkCount": 20,
+      "externalLinkCount": 8,
+      "externalWithoutSafeTarget": [],
+      "externalHosts": [
+        "www.avito.ru",
+        "yandex.ru"
+      ],
+      "unfilledHrefs": 0,
+      "images": [
+        {
+          "file": "hero-artur-480-DnKrIAJk.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в белой футболке «Федерация бокса Уфа» на улице"
+        },
+        {
+          "file": "coach-artur-480-CgMFGAVl.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в чёрной майке с медалями на шее"
+        },
+        {
+          "file": "studio-lobby-BQb9yVhd.webp",
+          "loaded": true,
+          "alt": "Лобби по адресу: Уфа, улица 50 лет СССР, 34"
+        }
+      ],
+      "imagesWithoutAlt": 0,
+      "menuButtonVisible": true,
+      "desktopNavVisible": false,
+      "touchControlsUnder44": [],
+      "fontsLoaded": [
+        "Onest",
+        "Golos Text"
+      ],
+      "pageErrors": []
+    },
+    "mobile-small": {
+      "title": "UNBROKEN — бокс, кикбоксинг и ОФП в Уфе | Персональный тренер",
+      "lang": "ru",
+      "viewport": "320x740",
+      "scrollWidth": 320,
+      "scrollHeight": 8614,
+      "horizontalOverflow": false,
+      "overflowing": [],
+      "h1Count": 1,
+      "h1Text": [
+        "Бокс и кикбоксинг — / один на один / с тренером"
+      ],
+      "h1Font": "Onest, \"Segoe UI\", Arial, sans-serif",
+      "bodyFont": "\"Golos Text\", \"Segoe UI\", Arial, sans-serif",
+      "h2Count": 7,
+      "brokenAnchors": [],
+      "internalLinkCount": 20,
+      "externalLinkCount": 8,
+      "externalWithoutSafeTarget": [],
+      "externalHosts": [
+        "www.avito.ru",
+        "yandex.ru"
+      ],
+      "unfilledHrefs": 0,
+      "images": [
+        {
+          "file": "hero-artur-480-DnKrIAJk.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в белой футболке «Федерация бокса Уфа» на улице"
+        },
+        {
+          "file": "coach-artur-480-CgMFGAVl.webp",
+          "loaded": true,
+          "alt": "Артур Давлетбаев в чёрной майке с медалями на шее"
+        },
+        {
+          "file": "studio-lobby-BQb9yVhd.webp",
+          "loaded": true,
+          "alt": "Лобби по адресу: Уфа, улица 50 лет СССР, 34"
+        }
+      ],
+      "imagesWithoutAlt": 0,
+      "menuButtonVisible": true,
+      "desktopNavVisible": false,
+      "touchControlsUnder44": [],
+      "fontsLoaded": [
+        "Onest",
+        "Golos Text"
+      ],
+      "pageErrors": []
+    }
+  },
+  "interactions": {
+    "mobileMenu": {
+      "initialHidden": true,
+      "initialAria": "false",
+      "openHidden": false,
+      "openAria": "true",
+      "openIcon": {
+        "menu": false,
+        "close": true
+      },
+      "escapeClosed": true,
+      "escapeFocusReturned": true,
+      "linkClosed": true,
+      "linkTargetNearTop": 74,
+      "breakpointClosed": true
+    },
+    "keyboard": {
+      "first": {
+        "cls": "skip-link",
+        "text": "Перейти к содержанию",
+        "visible": true
+      },
+      "hash": "#main"
+    }
+  },
+  "errors": []
+}

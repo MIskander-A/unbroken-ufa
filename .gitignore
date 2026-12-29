@@ -1,0 +1,9 @@
+node_modules/
+.npm-cache/
+dist/
+.deploy-gh-pages/
+unbroken-site.zip
+preview/_segments/
+.DS_Store
+Thumbs.db
+*.log
