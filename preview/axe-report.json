@@ -6,14 +6,42 @@
         "id": "color-contrast",
         "impact": "serious",
         "help": "Elements must meet minimum color contrast ratio thresholds",
-        "count": 1,
+        "count": 51,
         "nodes": [
           {
             "target": [
-              ".price-currency"
+              ".header-inner > .brand[href$=\"#top\"] > .brand-word"
             ],
-            "html": "<span class=\"price-currency\">₽</span>",
-            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            "html": "<span class=\"brand-word\">UNBROKEN</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".desktop-nav > a[href$=\"#directions\"]"
+            ],
+            "html": "<a href=\"#directions\">Направления</a>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".desktop-nav > a[href$=\"#coach\"]"
+            ],
+            "html": "<a href=\"#coach\">Тренер</a>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".desktop-nav > a[href$=\"#pricing\"]"
+            ],
+            "html": "<a href=\"#pricing\">Цены и график</a>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".desktop-nav > a[href$=\"#contacts\"]"
+            ],
+            "html": "<a href=\"#contacts\">Контакты</a>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
           }
         ]
       }
@@ -26,14 +54,42 @@
         "id": "color-contrast",
         "impact": "serious",
         "help": "Elements must meet minimum color contrast ratio thresholds",
-        "count": 1,
+        "count": 44,
         "nodes": [
           {
             "target": [
-              ".price-currency"
+              ".header-inner > .brand[href$=\"#top\"] > .brand-word"
             ],
-            "html": "<span class=\"price-currency\">₽</span>",
-            "summary": "Fix any of the following:\n  Element content contains only non-text characters"
+            "html": "<span class=\"brand-word\">UNBROKEN</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a background gradient"
+          },
+          {
+            "target": [
+              ".kicker--hero"
+            ],
+            "html": "<p class=\"kicker kicker--hero\">Персональные тренировки · Уфа</p>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+          },
+          {
+            "target": [
+              "#hero-title > span:nth-child(1)"
+            ],
+            "html": "<span>Удар.</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+          },
+          {
+            "target": [
+              "#hero-title > span:nth-child(2)"
+            ],
+            "html": "<span>Защита.</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
+          },
+          {
+            "target": [
+              "#hero-title > .accent-text"
+            ],
+            "html": "<span class=\"accent-text\">Характер.</span>",
+            "summary": "Fix any of the following:\n  Element's background color could not be determined due to a pseudo element"
           }
         ]
       }

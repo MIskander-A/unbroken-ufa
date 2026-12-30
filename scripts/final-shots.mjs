@@ -11,7 +11,7 @@ const executablePath = process.env.CHROME_PATH ?? 'C:\\Program Files\\Google\\Ch
 const browser = await chromium.launch({ executablePath, headless: true });
 
 async function open(viewport) {
-  const context = await browser.newContext({ viewport, locale: 'ru-RU', deviceScaleFactor: 1, colorScheme: 'light' });
+  const context = await browser.newContext({ viewport, locale: 'ru-RU', deviceScaleFactor: 1, colorScheme: 'dark' });
   const page = await context.newPage();
   const errors = [];
   page.on('console', (msg) => { if (msg.type() === 'error') errors.push(msg.text()); });
@@ -36,6 +36,21 @@ async function menuShot() {
   await page.waitForTimeout(350);
   await page.screenshot({ path: `${out}/mobile-menu.png` });
   console.log('mobile-menu', 'errors:', errors.length);
+  await context.close();
+}
+
+async function bookingShots() {
+  const { context, page, errors } = await open({ width: 1440, height: 1000 });
+  await page.locator('.hero [data-book-trigger]').click();
+  await page.waitForTimeout(350);
+  await page.screenshot({ path: `${out}/booking-form.png` });
+  await page.locator('#booking-modal input[name="name"]').fill('Иван');
+  await page.locator('#booking-modal input[name="phone"]').fill('+7 999 123-45-67');
+  await page.locator('#booking-modal select[name="direction"]').selectOption('Кикбоксинг');
+  await page.locator('#booking-modal [data-step="form"] button[type="submit"]').click();
+  await page.waitForTimeout(350);
+  await page.screenshot({ path: `${out}/booking-result.png` });
+  console.log('booking-modal', 'errors:', errors.length);
   await context.close();
 }
 
@@ -78,6 +93,7 @@ await topShot('tablet-768', { width: 768, height: 1024 });
 await topShot('mobile-390', { width: 390, height: 844 });
 await topShot('small-320', { width: 320, height: 740 });
 await menuShot();
+await bookingShots();
 await overview('desktop', { width: 1440, height: 900 });
 await overview('mobile', { width: 390, height: 844 });
 await browser.close();

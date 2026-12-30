@@ -20,7 +20,9 @@ for (const [name, viewport] of Object.entries({ desktop: { width: 1440, height: 
       window.scrollTo(0, y);
       await pause(80);
     }
+    document.querySelectorAll('[data-reveal]').forEach((el) => el.classList.add('is-visible'));
     window.scrollTo(0, 0);
+    await pause(800);
   });
   await page.addScriptTag({ content: axeSource });
   const results = await page.evaluate(async () => await axe.run(document, { resultTypes: ['violations', 'incomplete'] }));

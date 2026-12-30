@@ -10,7 +10,8 @@
     "preview": "vite preview --host 127.0.0.1",
     "verify": "node scripts/verify.mjs",
     "axe": "node scripts/axe.mjs",
-    "shots": "node scripts/final-shots.mjs"
+    "shots": "node scripts/final-shots.mjs",
+    "og": "node scripts/make-og.mjs"
   },
   "devDependencies": {
     "axe-core": "^4.11.0",
